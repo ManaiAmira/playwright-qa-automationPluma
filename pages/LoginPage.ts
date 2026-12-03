@@ -17,7 +17,7 @@ export class LoginPage extends BasePage {
     this.passwordInput = page.locator('[name="password"]');
     this.loginButton = page.getByText('Sign in');
     this.errorMessagePasword = page.getByText('The password you entered is not correct. Please try again.', { exact: true });
-    this.errorMessageEmail =  page.getByText('Invalid email')
+    this.errorMessageEmail =  page.locator('div.go3958317564');
     this.dashboard = page.locator('p').filter({ hasText: 'Dashboard' }).first();
   }
 
